@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.claude/
+anaconda_projects/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# Project specific - DO NOT commit data or secrets
+data/
+src/.env
+
+# Model files (only the big RF model goes through GDrive;
+# lr_model.joblib and feature_names.joblib are small and stay in the repo)
+results/rf_model.joblib
+*.pkl
+
+# Env files (any location)
+.env
